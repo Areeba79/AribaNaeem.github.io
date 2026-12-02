@@ -7,7 +7,12 @@
   "photo": "",
   "cv": "",
   "email": "",
-  "socials": [],
+  "socials": [
+    {
+      "label": "X",
+      "url": "https://x.com/areeba68"
+    }
+  ],
   "about": [],
   "research": [],
   "projects": [],
