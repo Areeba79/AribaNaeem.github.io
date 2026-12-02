@@ -56,7 +56,12 @@ function init(C) {
 
 
   /* Gallery: Research, Events, Wildlife Photography */
-  const gal = C.gallery || [];
+  const gal = (C.gallery || []).map(g => ({
+    ...g,
+    src: g.src?.startsWith("/images/")
+      ? g.src.slice(1)
+      : g.src
+  }));
   const cats = ["All", "Research", "Events", "Wildlife Photography"];
   let shown = gal;
   $("#filters").innerHTML = cats.map((c, i) => `<button aria-pressed="${i === 0}">${esc(c)}</button>`).join("");
