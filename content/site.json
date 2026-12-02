@@ -1,0 +1,26 @@
+{
+  "name": "",
+  "role": "",
+  "tagline": "",
+  "intro": "",
+  "now": "",
+  "photo": "",
+  "cv": "",
+  "email": "",
+  "socials": [],
+  "about": [],
+  "research": [],
+  "projects": [],
+  "publications": [],
+  "skills": [],
+  "education": [],
+  "honors": [],
+  "gallery": [
+    {
+      "src": "/images/66542.png",
+      "title": "Quantifying EvolutionaryInformation captured in Protein Langugae Models (PLMs)",
+      "cat": "Research",
+      "text": "Poster Presentation | Silver Jubilee Symposium, School of Computational and Integrative Sciences (SCIS), Jawaharlal Nehru University (JNU)"
+    }
+  ]
+}
