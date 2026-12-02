@@ -1,49 +1,238 @@
 backend:
   name: github
   repo: Areeba79/AribaNaeem.github.io
-  auth_methods: [token]
+  auth_methods:
+  - token
   branch: main
 media_folder: images
 public_folder: images
 collections:
-  - name: posts
-    label: Beyond the Abstract
-    label_singular: article
-    folder: content/posts
-    create: true
-    extension: md
-    format: frontmatter
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{title}} ({{category}})"
-    fields:
-      - {label: Title, name: title, widget: string, required: false}
-      - {label: Date, name: date, widget: datetime, required: false}
-      - {label: Section, name: category, widget: select, options: ["Research Spotlight", "Beyond the Findings", "Science & AI", "The Critical Lens", "Science, Explained"], required: false}
-      - {label: "The paper (title, authors, journal)", name: paper, widget: string, required: false}
-      - {label: "Link or DOI URL to the paper", name: link, widget: string, required: false}
-      - {label: "Draft (hidden from the site)", name: draft, widget: boolean, default: true, required: false}
-      - {label: Article, name: body, widget: markdown, required: false}
+- name: posts
+  label: Beyond the Abstract
+  label_singular: article
+  folder: content/posts
+  create: true
+  extension: md
+  format: frontmatter
+  slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+  summary: '{{title}} ({{category}})'
+  fields:
+  - label: Title
+    name: title
+    widget: string
+    required: false
+  - label: Date
+    name: date
+    widget: datetime
+    required: false
+  - label: Section
+    name: category
+    widget: select
+    options:
+    - Research Spotlight
+    - Beyond the Findings
+    - Science & AI
+    - The Critical Lens
+    - Science, Explained
+    required: false
+  - label: The paper (title, authors, journal)
+    name: paper
+    widget: string
+    required: false
+  - label: Link or DOI URL to the paper
+    name: link
+    widget: string
+    required: false
+  - label: Draft (hidden from the site)
+    name: draft
+    widget: boolean
+    default: true
+    required: false
+  - label: Article
+    name: body
+    widget: markdown
+    required: false
+- name: site
+  label: Profile and portfolio
+  files:
   - name: site
-    label: Profile and portfolio
-    files:
-      - name: site
-        label: Everything on the site
-        file: content/site.json
-        fields:
-          - {label: Name, name: name, widget: string, required: false}
-          - {label: Role, name: role, widget: string, required: false}
-          - {label: Headline, name: tagline, widget: string, required: false}
-          - {label: Intro, name: intro, widget: text, required: false}
-          - {label: "Now line", name: now, widget: string, required: false}
-          - {label: Portrait photo, name: photo, widget: image, required: false}
-          - {label: CV file, name: cv, widget: file, required: false}
-          - {label: Email, name: email, widget: string, required: false}
-          - {label: Social links, name: socials, widget: list, fields: [{label: Name, name: label, widget: string}, {label: URL, name: url, widget: string}], required: false}
-          - {label: About paragraphs, name: about, widget: list, field: {label: Paragraph, name: paragraph, widget: text}, required: false}
-          - {label: Research, name: research, widget: list, fields: [{label: When, name: when, widget: string}, {label: Role, name: role, widget: string}, {label: Organisation, name: org, widget: string}, {label: Description, name: text, widget: text}], required: false}
-          - {label: Projects, name: projects, widget: list, fields: [{label: Title, name: title, widget: string}, {label: Description, name: text, widget: text}, {label: Tags, name: tags, widget: list, field: {label: Tag, name: tag, widget: string}}, {label: Link, name: url, widget: string}], required: false}
-          - {label: Publications, name: publications, widget: list, fields: [{label: Title, name: title, widget: string}, {label: Status, name: status, widget: string}, {label: Authors, name: authors, widget: string}, {label: Journal or venue, name: venue, widget: string}, {label: Year, name: year, widget: string}, {label: Summary, name: text, widget: text}, {label: Link or DOI URL, name: link, widget: string}], required: false}
-          - {label: Skills, name: skills, widget: list, fields: [{label: Group, name: group, widget: string}, {label: Items, name: items, widget: list, field: {label: Item, name: item, widget: string}}], required: false}
-          - {label: Education, name: education, widget: list, fields: [{label: Title, name: title, widget: string}, {label: Details, name: sub, widget: string}], required: false}
-          - {label: Honours and service, name: honors, widget: list, fields: [{label: Title, name: title, widget: string}, {label: Details, name: sub, widget: string}], required: false}
-          - {label: Gallery, name: gallery, widget: list, fields: [{label: Photo, name: src, widget: image}, {label: Title, name: title, widget: string}, {label: Category, name: cat, widget: select, options: ["Research", "Events", "Wildlife Photography"]}, {label: Description, name: text, widget: text}], required: false}
+    label: Everything on the site
+    file: content/site.json
+    fields:
+    - label: Name
+      name: name
+      widget: string
+      required: false
+    - label: Role
+      name: role
+      widget: string
+      required: false
+    - label: Headline
+      name: tagline
+      widget: string
+      required: false
+    - label: Intro
+      name: intro
+      widget: text
+      required: false
+    - label: Now line
+      name: now
+      widget: string
+      required: false
+    - label: Portrait photo
+      name: photo
+      widget: image
+      required: false
+    - label: CV file
+      name: cv
+      widget: file
+      required: false
+    - label: Email
+      name: email
+      widget: string
+      required: false
+    - label: Social links
+      name: socials
+      widget: list
+      fields:
+      - label: Name
+        name: label
+        widget: string
+      - label: URL
+        name: url
+        widget: string
+      required: false
+    - label: About paragraphs
+      name: about
+      widget: list
+      field:
+        label: Paragraph
+        name: paragraph
+        widget: text
+      required: false
+    - label: Research
+      name: research
+      widget: list
+      fields:
+      - label: When
+        name: when
+        widget: string
+      - label: Role
+        name: role
+        widget: string
+      - label: Organisation
+        name: org
+        widget: string
+      - label: Description
+        name: text
+        widget: text
+      required: false
+    - label: Projects
+      name: projects
+      widget: list
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Description
+        name: text
+        widget: text
+      - label: Tags
+        name: tags
+        widget: list
+        field:
+          label: Tag
+          name: tag
+          widget: string
+      - label: Link
+        name: url
+        widget: string
+      required: false
+    - label: Publications
+      name: publications
+      widget: list
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Status
+        name: status
+        widget: string
+      - label: Authors
+        name: authors
+        widget: string
+        required: false
+      - label: Journal or venue
+        name: venue
+        widget: string
+        required: false
+      - label: Year
+        name: year
+        widget: string
+        required: false
+      - label: Summary
+        name: text
+        widget: text
+      - label: Link or DOI URL
+        name: link
+        widget: string
+        required: false
+      required: false
+    - label: Skills
+      name: skills
+      widget: list
+      fields:
+      - label: Group
+        name: group
+        widget: string
+      - label: Items
+        name: items
+        widget: list
+        field:
+          label: Item
+          name: item
+          widget: string
+      required: false
+    - label: Education
+      name: education
+      widget: list
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Details
+        name: sub
+        widget: string
+      required: false
+    - label: Honours and service
+      name: honors
+      widget: list
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Details
+        name: sub
+        widget: string
+      required: false
+    - label: Gallery
+      name: gallery
+      widget: list
+      fields:
+      - label: Photo
+        name: src
+        widget: image
+      - label: Title
+        name: title
+        widget: string
+      - label: Category
+        name: cat
+        widget: select
+        options:
+        - Research
+        - Events
+        - Wildlife Photography
+      - label: Description
+        name: text
+        widget: text
+      required: false
