@@ -62,7 +62,8 @@ function init(C) {
   $("#filters").innerHTML = cats.map((c, i) => `<button aria-pressed="${i === 0}">${esc(c)}</button>`).join("");
   const draw = cat => {
     shown = gal.filter(g => cat === "All" || g.cat === cat);
-    $("#grid").innerHTML = shown.length ? shown.map((g, i) => `<button data-i="${i}" aria-label="Open ${esc(g.title)}"><img src="${esc(g.src)}" alt="${esc(g.title)}" loading="lazy"><span><b>${esc(g.title)}</b>${esc(g.text || "")}</span></button>`).join("") : `<p class="muted">No photos here yet.</p>`;
+    $("#grid").innerHTML = shown.length ? shown.map((g, i) => `<button data-i="${i}" aria-label="Open ${esc(g.title)}"><img src="${esc(g.src)}" alt="${esc(g.title)}" loading="lazy"><span><b>${esc(g.title)}</b>${esc(g.text || "")}
+${g.date ? `<p class="gallery-date">${esc(g.date)}</p>` : ""}</span></button>`).join("") : `<p class="muted">No photos here yet.</p>`;
   };
   draw("All");
   $("#filters").addEventListener("click", e => {

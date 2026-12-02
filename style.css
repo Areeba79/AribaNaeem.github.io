@@ -202,3 +202,11 @@ h2::after{content:"";display:block;width:42px;height:4px;border-radius:4px;backg
 .pubitem .status{display:inline-block;font:600 .85rem var(--display);padding:.2rem .7rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-bottom:.6rem}
 .pubitem h3{font-size:1.4rem;margin-bottom:.3rem}
 .pubitem .org{color:var(--muted);margin-bottom:.5rem}
+
+
+.gallery-date {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 6px;
+  letter-spacing: 0.3px;
+}

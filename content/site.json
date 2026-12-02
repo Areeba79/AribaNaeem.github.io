@@ -1,31 +1,256 @@
 {
-  "name": "",
-  "role": "",
-  "tagline": "",
-  "intro": "",
-  "now": "",
-  "photo": "",
-  "cv": "",
-  "email": "",
+  "name": "Ariba Naeem",
+  "role": "Computational biologist and bioinformatics researcher",
+  "tagline": "Building Intelligent and Interpretable AI for Biology",
+  "intro": "I build AI and machine-learning workflows for protein, DNA and variant analysis, aiming for models that are reliable and interpretable enough to guide real biological discovery.",
+  "now": "Now: research intern at the Itan Lab, Icahn School of Medicine at Mount Sinai, and at SciWhyLab, Jawaharlal Nehru University.",
+  "photo": "images/photo26.png",
+  "cv": "Ariba_CV_2026.pdf",
+  "email": "areebasaifi6844@gmail.com",
   "socials": [
     {
-      "label": "X",
+      "label": "GitHub",
+      "url": "https://github.com/Areeba79"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ariba-naeem-69a100204/"
+    },
+    {
+      "label": "𝕏",
       "url": "https://x.com/areeba68"
     }
   ],
-  "about": [],
-  "research": [],
-  "projects": [],
-  "publications": [],
-  "skills": [],
-  "education": [],
-  "honors": [],
+  "research": [
+    {
+      "when": "June 2026 – present",
+      "role": "Research Intern",
+      "org": "SciWhyLab, School of Computational and Integrative Sciences, JNU, New Delhi",
+      "text": "Working with Prof. Shandar Ahmad on protein foundation-model research on the PARAM Rudra HPC system, improving how protein representations capture structural and functional information at scale."
+    },
+    {
+      "when": "Aug 2025 – present",
+      "role": "Research Intern",
+      "org": "Itan Lab, Icahn School of Medicine at Mount Sinai, New York",
+      "text": "Working with Prof. Yuval Itan on fine-tuning domain-specific biomedical language models, including PubMedBERT classification of disease-associated variants from literature, and applying ML and LLM methods to variant-effect prediction."
+    },
+    {
+      "when": "M.Sc. dissertation",
+      "role": "Biological Validation Study of Protein Language Models",
+      "org": "Jawaharlal Nehru University",
+      "text": "Evaluated ProtBERT, ESM-2 and ProtT5 for biologically meaningful representations and built scalable Python pipelines and deep-learning models to study relationships among protein representations."
+    },
+    {
+      "when": "Undergraduate",
+      "role": "Phylogenetics and microbiology research",
+      "org": "University of Delhi",
+      "text": "Protein-sequence phylogenetics with Clustal Omega, MEGA and Phylip, and growth-inhibition assays of Withania somnifera against E. coli."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Thermostable IsPETase variants",
+      "tags": [
+        "ESM-2",
+        "PyRosetta",
+        "Protein engineering"
+      ],
+      "url": "",
+      "text": "A hybrid protein language model and physics workflow that ranks candidate mutations for thermostability, combining likelihood-ratio screening, catalytic-site protection, solvent-accessibility filters and structural energy scoring for PET degradation."
+    },
+    {
+      "title": "Benchmarking protein language models",
+      "tags": [
+        "ProtBERT",
+        "ESM-2",
+        "ProtT5"
+      ],
+      "url": "",
+      "text": "Benchmarked protein language-model representations to test how well they capture biologically meaningful information, using computational and deep-learning analyses."
+    },
+    {
+      "title": "E. coli genome assembly and annotation",
+      "tags": [
+        "SPAdes",
+        "Prokka",
+        "NGS"
+      ],
+      "url": "https://github.com/Areeba79/ecoli-genome-annotation-pipeline",
+      "text": "An NGS pipeline (FastQC, Trimmomatic, SPAdes, QUAST, Prokka) that produced an 85-contig, 4.55 Mb assembly with 4,251 CDS, 83 tRNA and 5 rRNA genes annotated."
+    },
+    {
+      "title": "HLA polymorphism analysis",
+      "tags": [
+        "Immunoinformatics"
+      ],
+      "url": "https://github.com/Areeba79/HLA-Polymorphism-Peptide-Diversity",
+      "text": "Analysed about 9,000 HLA-A alleles and found 60% of amino-acid positions polymorphic, with variation concentrated in antigen-binding regions."
+    },
+    {
+      "title": "Transcriptome assembly and expression",
+      "tags": [
+        "RNA-seq",
+        "Differential expression"
+      ],
+      "url": "https://github.com/Areeba79/E.coli-rna-seq-data-assembly-",
+      "text": "Compared reference-based and de novo RNA-seq assembly and ran differential gene-expression analysis for E. coli control and mutant conditions."
+    },
+    {
+      "title": "Simulation and screening",
+      "tags": [
+        "GROMACS",
+        "Docking"
+      ],
+      "url": "",
+      "text": "Molecular-dynamics simulations, virtual screening for drug discovery, and K-means clustering to find genomic patterns."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Protein AI and structural biology",
+      "items": [
+        "ESM-2",
+        "ProtBERT",
+        "ProtT5",
+        "Protein embeddings",
+        "PSSM",
+        "PyRosetta",
+        "PyMOL",
+        "UCSF Chimera"
+      ]
+    },
+    {
+      "group": "AI and machine learning",
+      "items": [
+        "PyTorch",
+        "Transformers",
+        "LLMs",
+        "NLP",
+        "Fine-tuning",
+        "Transfer learning",
+        "PCA / t-SNE / UMAP",
+        "scikit-learn"
+      ]
+    },
+    {
+      "group": "Programming",
+      "items": [
+        "Python",
+        "R",
+        "Linux / Bash",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "SciPy"
+      ]
+    },
+    {
+      "group": "Bioinformatics and genomics",
+      "items": [
+        "BLAST",
+        "HMMER",
+        "MSA",
+        "RNA-seq",
+        "Comparative genomics",
+        "Phylogenetics",
+        "Immunoinformatics"
+      ]
+    },
+    {
+      "group": "NGS and genome analysis",
+      "items": [
+        "FastQC",
+        "Trimmomatic",
+        "SPAdes",
+        "QUAST",
+        "Prokka",
+        "SAMtools",
+        "MultiQC"
+      ]
+    },
+    {
+      "group": "HPC and reproducibility",
+      "items": [
+        "PARAM Rudra",
+        "GPU computing",
+        "Git / GitHub",
+        "Docker",
+        "Nextflow",
+        "Snakemake"
+      ]
+    },
+    {
+      "group": "Molecular modelling",
+      "items": [
+        "GROMACS",
+        "AutoDock",
+        "Molecular dynamics",
+        "Docking",
+        "Virtual screening"
+      ]
+    },
+    {
+      "group": "Laboratory",
+      "items": [
+        "DNA isolation",
+        "Gel electrophoresis",
+        "SDS-PAGE",
+        "Protein purification",
+        "ELISA",
+        "Spectrophotometry"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "M.Sc., Computational and Integrative Sciences (Bioinformatics)",
+      "sub": "Jawaharlal Nehru University, New Delhi · 2024–2026 · CGPA 7.12 / 9.0"
+    },
+    {
+      "title": "B.Sc. (Hons.), Zoology",
+      "sub": "Deshbandhu College, University of Delhi · 2021–2024 · CGPA 7.58 / 10"
+    }
+  ],
+  "honors": [
+    {
+      "title": "All India Rank 1, CUET-PG 2024 (Nanosciences)",
+      "sub": ""
+    },
+    {
+      "title": "Organiser, National Symposium on Start-ups in Biological Sciences",
+      "sub": "2024"
+    },
+    {
+      "title": "Organiser and workshop lead, GEE-Quiz and Google Earth Engine Workshop",
+      "sub": "2022"
+    },
+    {
+      "title": "Student coordinator, International Conference on Natural Products and Human Health",
+      "sub": "2022"
+    }
+  ],
+  "about": [
+    "I’m a computational biologist with an M.Sc. in Computational and Integrative Sciences from Jawaharlal Nehru University and a B.Sc. (Hons.) in Zoology from the University of Delhi.",
+    "My work sits between machine learning and molecular biology: understanding what protein language models actually learn, and using them to engineer proteins and interpret genetic variants. I speak English, Hindi and Urdu."
+  ],
   "gallery": [
     {
       "src": "/images/66542.png",
       "title": "Quantifying EvolutionaryInformation captured in Protein Langugae Models (PLMs)",
       "cat": "Research",
-      "text": "Poster Presentation | Silver Jubilee Symposium, School of Computational and Integrative Sciences (SCIS), Jawaharlal Nehru University (JNU)"
+      "text": "Poster Presentation | Silver Jubilee Symposium, School of Computational and Integrative Sciences (SCIS), Jawaharlal Nehru University (JNU)",
+      "date": "2026-12-03"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Biological Validation of Protein Large Language Models",
+      "status": "Manuscript in preparation",
+      "authors": "",
+      "venue": "",
+      "year": "",
+      "text": "Evaluates whether protein language models (ProtBERT, ESM-2 and ProtT5) capture biologically meaningful information in their representations, using computational and deep-learning analyses.",
+      "link": ""
     }
   ]
 }
